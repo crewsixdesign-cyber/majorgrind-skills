@@ -1,0 +1,29 @@
+{
+  "name": "MajorGrind Skills",
+  "description": "Free agent skills for self-starters and small-business owners.",
+  "homepage": "https://majorgrind.com",
+  "license": "MIT",
+  "repository": "https://github.com/crewsixdesign-cyber/majorgrind-skills",
+  "skills": [
+    {
+      "name": "first-90-days",
+      "path": "skills/first-90-days/SKILL.md",
+      "url": "https://github.com/crewsixdesign-cyber/majorgrind-skills/blob/main/skills/first-90-days/SKILL.md"
+    },
+    {
+      "name": "first-screen-check",
+      "path": "skills/first-screen-check/SKILL.md",
+      "url": "https://github.com/crewsixdesign-cyber/majorgrind-skills/blob/main/skills/first-screen-check/SKILL.md"
+    },
+    {
+      "name": "majorgrind-start-here",
+      "path": "skills/majorgrind-start-here/SKILL.md",
+      "url": "https://github.com/crewsixdesign-cyber/majorgrind-skills/blob/main/skills/majorgrind-start-here/SKILL.md"
+    },
+    {
+      "name": "trade-season-calendar",
+      "path": "skills/trade-season-calendar/SKILL.md",
+      "url": "https://github.com/crewsixdesign-cyber/majorgrind-skills/blob/main/skills/trade-season-calendar/SKILL.md"
+    }
+  ]
+}

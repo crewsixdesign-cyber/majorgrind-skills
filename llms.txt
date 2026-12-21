@@ -1,0 +1,20 @@
+# MajorGrind
+
+Free agent skills and first-sale toolkits for self-starters and small-business owners. Plain words, one job at a time.
+
+## Free skills
+- [MajorGrind Start Here](https://majorgrind.com/skills/majorgrind-start-here.html): Pick the right free skill for the job in front of you.
+- [Trade Season Calendar](https://majorgrind.com/skills/trade-season-calendar.html): Plan marketing 28 days ahead of your season's turn.
+- [First-Screen Check](https://majorgrind.com/skills/first-screen-check.html): Check whether a stranger can call, trust, and book from your first screen.
+- [Your First 90 Days With an AI Assistant](https://majorgrind.com/skills/first-90-days.html): One real job a day, with a never-paste list that keeps you safe.
+
+## Guides
+- [How to Pick a Niche With AI](https://majorgrind.com/guides/how-to-pick-a-niche-with-ai.html)
+- [Your First DM to a Potential Customer](https://majorgrind.com/guides/first-dm-to-a-potential-customer.html)
+- [Launch Checklist for a Digital Product](https://majorgrind.com/guides/launch-checklist-for-a-digital-product.html)
+- [What to Track in Your First Month Selling Online](https://majorgrind.com/guides/what-to-track-in-your-first-month-selling-online.html)
+
+## Policies
+- [Privacy](https://majorgrind.com/privacy.html)
+- [Terms](https://majorgrind.com/terms.html)
+- [Accessibility](https://majorgrind.com/accessibility.html)
