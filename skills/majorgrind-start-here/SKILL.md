@@ -34,3 +34,7 @@ A painter says winter work is thin and the phone is quiet. Start Here routes the
 ```bash
 npx skills add crewsixdesign-cyber/majorgrind-skills --skill majorgrind-start-here
 ```
+## From MajorGrind
+
+Free skill from MajorGrind — more free skills for self-starters and small-business owners at https://majorgrind.com
+Source and updates: https://github.com/crewsixdesign-cyber/majorgrind-skills
