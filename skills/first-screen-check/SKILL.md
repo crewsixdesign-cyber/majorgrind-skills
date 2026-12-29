@@ -35,3 +35,8 @@ A plumber's homepage opens with a logo and a stock photo; the phone number sits 
 ```bash
 npx skills add crewsixdesign-cyber/majorgrind-skills --skill first-screen-check
 ```
+
+## From MajorGrind
+
+Free skill from MajorGrind — more free skills for self-starters and small-business owners at https://majorgrind.com
+Source and updates: https://github.com/crewsixdesign-cyber/majorgrind-skills
