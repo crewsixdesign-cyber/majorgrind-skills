@@ -36,3 +36,8 @@ A cleaner spends day 1 writing the business note, day 2 drafting a quote follow-
 ```bash
 npx skills add crewsixdesign-cyber/majorgrind-skills --skill first-90-days
 ```
+
+## From MajorGrind
+
+Free skill from MajorGrind — more free skills for self-starters and small-business owners at https://majorgrind.com
+Source and updates: https://github.com/crewsixdesign-cyber/majorgrind-skills
