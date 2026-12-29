@@ -14,7 +14,6 @@ npx skills add crewsixdesign-cyber/majorgrind-skills --skill <skill-name>
 | Skill | What it does |
 |---|---|
 | [majorgrind-start-here](skills/majorgrind-start-here/SKILL.md) | Pick the right free skill for the job in front of you. |
-| [trade-season-calendar](skills/trade-season-calendar/SKILL.md) | Plan marketing 28 days ahead of your season's turn. |
 | [first-screen-check](skills/first-screen-check/SKILL.md) | Check whether a stranger can call, trust, and book from your first screen. |
 | [first-90-days](skills/first-90-days/SKILL.md) | One real job a day, with a never-paste list that keeps you safe. |
 | [review-routine](skills/review-routine/SKILL.md) | Ask for reviews at the right moment and answer every one. |
