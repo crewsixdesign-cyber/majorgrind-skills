@@ -36,5 +36,6 @@ npx skills add crewsixdesign-cyber/majorgrind-skills --skill majorgrind-start-he
 ```
 ## From MajorGrind
 
+
 Free skill from MajorGrind — more free skills for self-starters and small-business owners at https://majorgrind.com
 Source and updates: https://github.com/crewsixdesign-cyber/majorgrind-skills
