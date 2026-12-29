@@ -6,6 +6,11 @@
   "repository": "https://github.com/crewsixdesign-cyber/majorgrind-skills",
   "skills": [
     {
+      "name": "design-process",
+      "path": "skills/design-process/SKILL.md",
+      "url": "https://github.com/crewsixdesign-cyber/majorgrind-skills/blob/main/skills/design-process/SKILL.md"
+    },
+    {
       "name": "first-90-days",
       "path": "skills/first-90-days/SKILL.md",
       "url": "https://github.com/crewsixdesign-cyber/majorgrind-skills/blob/main/skills/first-90-days/SKILL.md"
@@ -16,14 +21,44 @@
       "url": "https://github.com/crewsixdesign-cyber/majorgrind-skills/blob/main/skills/first-screen-check/SKILL.md"
     },
     {
+      "name": "less-ui",
+      "path": "skills/less-ui/SKILL.md",
+      "url": "https://github.com/crewsixdesign-cyber/majorgrind-skills/blob/main/skills/less-ui/SKILL.md"
+    },
+    {
       "name": "majorgrind-start-here",
       "path": "skills/majorgrind-start-here/SKILL.md",
       "url": "https://github.com/crewsixdesign-cyber/majorgrind-skills/blob/main/skills/majorgrind-start-here/SKILL.md"
     },
     {
+      "name": "plain-ui-text",
+      "path": "skills/plain-ui-text/SKILL.md",
+      "url": "https://github.com/crewsixdesign-cyber/majorgrind-skills/blob/main/skills/plain-ui-text/SKILL.md"
+    },
+    {
       "name": "trade-season-calendar",
       "path": "skills/trade-season-calendar/SKILL.md",
       "url": "https://github.com/crewsixdesign-cyber/majorgrind-skills/blob/main/skills/trade-season-calendar/SKILL.md"
+    },
+    {
+      "name": "ui-behavior",
+      "path": "skills/ui-behavior/SKILL.md",
+      "url": "https://github.com/crewsixdesign-cyber/majorgrind-skills/blob/main/skills/ui-behavior/SKILL.md"
+    },
+    {
+      "name": "ui-consistency",
+      "path": "skills/ui-consistency/SKILL.md",
+      "url": "https://github.com/crewsixdesign-cyber/majorgrind-skills/blob/main/skills/ui-consistency/SKILL.md"
+    },
+    {
+      "name": "ui-layout",
+      "path": "skills/ui-layout/SKILL.md",
+      "url": "https://github.com/crewsixdesign-cyber/majorgrind-skills/blob/main/skills/ui-layout/SKILL.md"
+    },
+    {
+      "name": "seo-aeo-geo-check",
+      "path": "skills/seo-aeo-geo-check/SKILL.md",
+      "url": "https://github.com/crewsixdesign-cyber/majorgrind-skills/blob/main/skills/seo-aeo-geo-check/SKILL.md"
     }
   ]
 }

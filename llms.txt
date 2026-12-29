@@ -1,20 +1,33 @@
 # MajorGrind
 
-Free agent skills and first-sale toolkits for self-starters and small-business owners. Plain words, one job at a time.
+Free agent skills and first-sale toolkits for self-starters. A new SEO / AEO / GEO skill every week.
 
-## Free skills
+## Skills
 - [MajorGrind Start Here](https://majorgrind.com/skills/majorgrind-start-here.html): Pick the right free skill for the job in front of you.
 - [Trade Season Calendar](https://majorgrind.com/skills/trade-season-calendar.html): Plan marketing 28 days ahead of your season's turn.
-- [First-Screen Check](https://majorgrind.com/skills/first-screen-check.html): Check whether a stranger can call, trust, and book from your first screen.
-- [Your First 90 Days With an AI Assistant](https://majorgrind.com/skills/first-90-days.html): One real job a day, with a never-paste list that keeps you safe.
+- [First-Screen Check](https://majorgrind.com/skills/first-screen-check.html): Can a stranger call, trust, and book from your first screen?
+- [Your First 90 Days With an AI Assistant](https://majorgrind.com/skills/first-90-days.html): One real job a day, with a never-paste list.
+- [SEO / AEO / GEO Check](https://majorgrind.com/skills/seo-aeo-geo-check.html): Be found by Google, answer engines, and AI assistants — plain checks, in order.
+
+- [Plain UI Text](https://majorgrind.com/skills/plain-ui-text.html): Write the words on a screen in plain words customers understand, with nothing extra.
+- [Less UI](https://majorgrind.com/skills/less-ui.html): Cut a screen down to what the user can act on.
+- [UI Layout](https://majorgrind.com/skills/ui-layout.html): Lay out a screen so related things sit together and nothing shifts.
+- [UI Behavior](https://majorgrind.com/skills/ui-behavior.html): Make screens behave the same way every time: clickable rows, one primary button, filters in the URL.
+- [UI Consistency](https://majorgrind.com/skills/ui-consistency.html): Keep every page consistent: reuse the component, fix it everywhere at once.
+- [Design Process](https://majorgrind.com/skills/design-process.html): Draw about three options first, critique and cut your own screen, then build.
 
 ## Guides
 - [How to Pick a Niche With AI](https://majorgrind.com/guides/how-to-pick-a-niche-with-ai.html)
 - [Your First DM to a Potential Customer](https://majorgrind.com/guides/first-dm-to-a-potential-customer.html)
 - [Launch Checklist for a Digital Product](https://majorgrind.com/guides/launch-checklist-for-a-digital-product.html)
 - [What to Track in Your First Month Selling Online](https://majorgrind.com/guides/what-to-track-in-your-first-month-selling-online.html)
+- [SEO, AEO, and GEO Basics for Owners](https://majorgrind.com/guides/seo-aeo-geo-basics.html)
+- [How to Get Found by AI Assistants](https://majorgrind.com/guides/get-found-by-ai-assistants.html)
+- [A Free Skill Every Week: How It Works](https://majorgrind.com/guides/free-skill-every-week.html)
+- [Scripts vs. AI: Which Should Do the Job?](https://majorgrind.com/guides/scripts-vs-ai.html)
 
-## Policies
-- [Privacy](https://majorgrind.com/privacy.html)
-- [Terms](https://majorgrind.com/terms.html)
-- [Accessibility](https://majorgrind.com/accessibility.html)
+## Start
+- [Free sample](https://majorgrind.com/free-sample.html)
+- [Newsletter](https://majorgrind.com/newsletter.html)
+- [Starter scripts & MCPs](https://majorgrind.com/scripts-mcps.html)
+- [GitHub skills](https://github.com/crewsixdesign-cyber/majorgrind-skills)
