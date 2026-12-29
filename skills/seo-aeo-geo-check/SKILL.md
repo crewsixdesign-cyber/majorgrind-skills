@@ -14,3 +14,8 @@ Use when an owner asks why they do not show up in search or AI answers.
 4. Rank by lost customers first. End with the single fix for today and how to confirm it.
 
 Never invent ratings, reviews, prices, or facts the business did not supply.
+
+## From MajorGrind
+
+Free skill from MajorGrind — more free skills for self-starters and small-business owners at https://majorgrind.com
+Source and updates: https://github.com/crewsixdesign-cyber/majorgrind-skills
