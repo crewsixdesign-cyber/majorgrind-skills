@@ -17,6 +17,7 @@ npx skills add crewsixdesign-cyber/majorgrind-skills --skill <skill-name>
 | [trade-season-calendar](skills/trade-season-calendar/SKILL.md) | Plan marketing 28 days ahead of your season's turn. |
 | [first-screen-check](skills/first-screen-check/SKILL.md) | Check whether a stranger can call, trust, and book from your first screen. |
 | [first-90-days](skills/first-90-days/SKILL.md) | One real job a day, with a never-paste list that keeps you safe. |
+| [review-routine](skills/review-routine/SKILL.md) | Ask for reviews at the right moment and answer every one. |
 | [plain-ui-text](skills/plain-ui-text/SKILL.md) | Write the words on a screen in plain words customers understand, with nothing extra. |
 | [less-ui](skills/less-ui/SKILL.md) | Cut a screen down to what the user can act on. |
 | [ui-layout](skills/ui-layout/SKILL.md) | Lay out a screen so related things sit together and nothing shifts. |

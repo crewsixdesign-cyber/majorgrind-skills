@@ -7,6 +7,7 @@ Free agent skills and first-sale toolkits for self-starters. A new SEO / AEO / G
 - [Trade Season Calendar](https://majorgrind.com/skills/trade-season-calendar.html): Plan marketing 28 days ahead of your season's turn.
 - [First-Screen Check](https://majorgrind.com/skills/first-screen-check.html): Can a stranger call, trust, and book from your first screen?
 - [Your First 90 Days With an AI Assistant](https://majorgrind.com/skills/first-90-days.html): One real job a day, with a never-paste list.
+- [Review Routine](https://majorgrind.com/skills/review-routine.html): Ask at the right moment, and answer every review.
 - [SEO / AEO / GEO Check](https://majorgrind.com/skills/seo-aeo-geo-check.html): Be found by Google, answer engines, and AI assistants — plain checks, in order.
 
 - [Plain UI Text](https://majorgrind.com/skills/plain-ui-text.html): Write the words on a screen in plain words customers understand, with nothing extra.
