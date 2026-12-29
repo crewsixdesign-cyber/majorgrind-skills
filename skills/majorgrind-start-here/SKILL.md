@@ -15,7 +15,7 @@ Pick the right free skill for the job in front of you.
 
 ## How to run it
 1. Ask what the user sells or wants to sell, who buys it, and what job is eating their time this week. One question at a time.
-2. Match the job: slow or busy season planning -> trade-season-calendar; website losing visitors -> first-screen-check; new to AI, no routine yet -> first-90-days.
+2. Match the job: website losing visitors -> first-screen-check; new to AI, no routine yet -> first-90-days.
 3. If none fit, say so plainly and give a general first step: write down what you sell, who buys it, your prices, and your hours, and teach that to your assistant once.
 4. End with exactly one action the user can finish today, and name the skill to run next.
 
@@ -23,7 +23,7 @@ Pick the right free skill for the job in front of you.
 A short answer: the skill that fits, why it fits in one sentence, and the one thing to do today.
 
 ## Worked example
-A painter says winter work is thin and the phone is quiet. Start Here routes them to trade-season-calendar and gives today's step: list last winter's jobs and the month each one booked.
+A painter says the phone is quiet even though people visit the site. Start Here routes them to first-screen-check and gives today's step: open your homepage on your phone and check whether a stranger can call you in one tap.
 
 ## Ground rules
 - Never ask for passwords, payment-card numbers, or customer private data.
